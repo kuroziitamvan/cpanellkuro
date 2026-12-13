@@ -1,6 +1,6 @@
 const config = {
   token: '9259664730:AAFMSvOQ_oJSEPOlyhd8GTBDe-shocRit9M',
-  adminId: '8037063458', 
+  adminId: '6366171269', 
   pp: 'https://files.catbox.moe/qw4xxi.jpg',
 urladmin: 'https://t.me/xalvadord',
   pp: 'https://files.catbox.moe/qw4xxi.jpg',
