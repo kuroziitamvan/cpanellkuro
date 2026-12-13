@@ -1,5 +1,5 @@
 const config = {
-  token: '7859750153:AAG0sPx_A6vqFpvyIctEid5EMQ2IOcGmwH8',
+  token: '9259664730:AAFMSvOQ_oJSEPOlyhd8GTBDe-shocRit9M',
   adminId: '8037063458', 
   pp: 'https://files.catbox.moe/qw4xxi.jpg',
 urladmin: 'https://t.me/xalvadord',
