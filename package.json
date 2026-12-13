@@ -1,0 +1,16 @@
+{
+  "name": "cpanellkuro-safe-bot",
+  "version": "1.0.0",
+  "description": "Safe Telegram bot starter with admin-only utility commands",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "dotenv": "^16.4.5"
+  }
+}
